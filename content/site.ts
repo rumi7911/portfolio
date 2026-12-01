@@ -5,7 +5,7 @@ export const siteUrl = (
 export const siteName = 'Muhammad Sohaib Roomi';
 
 export const siteDescription =
-  'Secure AI operations systems, Cyber Essentials readiness tools, agentic workflows, and automation consulting for service businesses.';
+  'AI support quality and evaluation: help-centre audits, AI agent testing, grounded answers and better handoffs. Also agentic workflows and secure automation.';
 
 export const author = {
   name: 'Muhammad Sohaib Roomi',

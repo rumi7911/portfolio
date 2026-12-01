@@ -25,10 +25,13 @@ export default function Home() {
       <section className="grid gap-12 border-b border-border pb-16 lg:grid-cols-[minmax(0,1fr)_260px] lg:items-start">
         <div className="max-w-3xl">
           <h1 className="font-mono text-3xl font-semibold leading-tight sm:text-4xl">
-            I build secure AI systems for service businesses and UK SMEs.
+            I make AI support agents trustworthy.
           </h1>
           <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted">
-            I’m Muhammad Sohaib Roomi, founder of{' '}
+            I’m Muhammad Sohaib Roomi. I test AI support agents on realistic
+            tickets, find where they make things up or hand off badly, and fix
+            the content and prompts behind them. Ex-NOC engineer, MSc Cyber
+            Security (Distinction), builder of{' '}
             <a
               href="https://www.cognumi.co.uk/"
               target="_blank"
@@ -46,14 +49,15 @@ export default function Home() {
             >
               BrightCert
             </a>
-            . I design and deploy AI-managed workflows and Cyber Essentials
-            readiness tools that help small teams move faster with
-            security-minded execution.
+            . Based in Lahore, working remotely.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <CTAButton href={bookConsultUrl}>
-              Book AI consult
+              Book a 20-min call
+            </CTAButton>
+            <CTAButton href="/blog/ai-support-readiness-audit" variant="secondary">
+              See a worked audit
             </CTAButton>
             <CTAButton href="/projects" variant="secondary">
               View work
