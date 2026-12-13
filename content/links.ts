@@ -39,3 +39,16 @@ export const relevanceAiAgentThreeUrl =
   'https://marketplace.relevanceai.com/listing/b48057c2-ce33-4738-a24e-5f8e28aa4f72';
 
 export const newsletterUrl = 'https://brightcertbrief.beehiiv.com/';
+
+export const newsletterLatestIssueUrl =
+  'https://brightcertbrief.beehiiv.com/p/brightcert-brief-1';
+
+// UTM tags let beehiiv's acquisition report show which placement drove a signup.
+export function newsletterLink(placement: string) {
+  const params = new URLSearchParams({
+    utm_source: 'portfolio',
+    utm_medium: placement,
+    utm_campaign: 'brightcert_brief',
+  });
+  return `${newsletterUrl}?${params.toString()}`;
+}

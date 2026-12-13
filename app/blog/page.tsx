@@ -52,7 +52,7 @@ export default function Blog() {
 
       <BlogContent posts={posts} />
 
-      <NewsletterSignup />
+      <NewsletterSignup placement="blog_index" />
     </div>
   );
 }

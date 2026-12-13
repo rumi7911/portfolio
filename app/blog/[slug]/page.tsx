@@ -2,8 +2,12 @@ import { notFound } from 'next/navigation';
 import { getAllPosts, getPostBySlug } from '@/lib/posts';
 import { JsonLd } from '@/components/JsonLd';
 import { MarkdownRenderer } from '@/components/MarkdownRenderer';
+import { NewsletterSignup } from '@/components/NewsletterSignup';
 import { absoluteUrl, author } from '@/content/site';
 import Link from 'next/link';
+
+// Posts with these tags are read by the people the newsletter is written for.
+const securityTags = ['Cybersecurity', 'Cyber Essentials', 'BrightCert'];
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -105,6 +109,15 @@ export default async function BlogPost({ params }: Props) {
       </div>
 
       <MarkdownRenderer html={post.contentHtml} />
+
+      {post.tags?.some((tag) => securityTags.includes(tag)) ? (
+        <div className="pt-6">
+          <NewsletterSignup
+            placement={`post_${post.slug}`}
+            lead="If this post was useful, the Brief does the same every week for the security news that matters to small businesses."
+          />
+        </div>
+      ) : null}
     </article>
   );
 }

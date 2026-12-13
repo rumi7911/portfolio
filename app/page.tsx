@@ -1,6 +1,6 @@
 import { CapabilityRow } from '@/components/CapabilityRow';
 import { CTAButton } from '@/components/CTAButton';
-import { NewsletterSignup } from '@/components/NewsletterSignup';
+import { NewsletterCard } from '@/components/NewsletterSignup';
 import { PostList } from '@/components/PostList';
 import { ProjectCard } from '@/components/ProjectCard';
 import { ProofBlock } from '@/components/ProofBlock';
@@ -23,8 +23,8 @@ export default function Home() {
 
   return (
     <div className="space-y-20">
-      <section className="grid gap-12 border-b border-border pb-16 lg:grid-cols-[minmax(0,1fr)_260px] lg:items-start">
-        <div className="max-w-3xl">
+      <section className="grid gap-12 border-b border-border pb-16 lg:grid-cols-[minmax(0,1fr)_260px]">
+        <div className="flex max-w-3xl flex-col">
           <h1 className="font-mono text-3xl font-semibold leading-tight sm:text-4xl">
             I make AI support agents trustworthy.
           </h1>
@@ -100,9 +100,14 @@ export default function Home() {
           <div className="mt-10">
             <SocialLinks />
           </div>
+
+          {/* mt-auto pins the card to the bottom so it lines up with the profile card */}
+          <div className="mt-10 max-w-md lg:mt-auto lg:pt-10">
+            <NewsletterCard placement="home_hero" />
+          </div>
         </div>
 
-        <aside className="grid gap-6 sm:grid-cols-[190px_1fr] lg:grid-cols-1">
+        <aside className="grid content-start gap-6 sm:grid-cols-[190px_1fr] lg:grid-cols-1">
           <div
             className="relative mx-auto bg-white p-3 pb-6 shadow-soft transition-transform duration-300 hover:rotate-0 dark:bg-neutral-900 lg:rotate-1"
           >
@@ -267,8 +272,6 @@ export default function Home() {
         </div>
         <PostList posts={posts} />
       </section>
-
-      <NewsletterSignup />
 
       <section className="border border-border bg-surface p-8 sm:p-10">
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">

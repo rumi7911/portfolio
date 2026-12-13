@@ -8,6 +8,7 @@ Primary site: https://rumi7911.github.io/portfolio/
 Contact: sohaib.7911@gmail.com
 Booking: https://cal.eu/cognumi-ltd-w5iyjv/call-with-rumi
 Sitemap: https://rumi7911.github.io/portfolio/sitemap.xml
+Newsletter: https://brightcertbrief.beehiiv.com/ (BrightCert Brief, weekly cyber security news for small businesses, every Monday)
 
 ## Core Pages
 
