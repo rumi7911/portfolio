@@ -37,3 +37,5 @@ export const relevanceAiAgentTwoUrl =
 
 export const relevanceAiAgentThreeUrl =
   'https://marketplace.relevanceai.com/listing/b48057c2-ce33-4738-a24e-5f8e28aa4f72';
+
+export const newsletterUrl = 'https://brightcertbrief.beehiiv.com/';

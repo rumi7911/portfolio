@@ -1,5 +1,6 @@
 import { CapabilityRow } from '@/components/CapabilityRow';
 import { CTAButton } from '@/components/CTAButton';
+import { NewsletterSignup } from '@/components/NewsletterSignup';
 import { PostList } from '@/components/PostList';
 import { ProjectCard } from '@/components/ProjectCard';
 import { ProofBlock } from '@/components/ProofBlock';
@@ -266,6 +267,8 @@ export default function Home() {
         </div>
         <PostList posts={posts} />
       </section>
+
+      <NewsletterSignup />
 
       <section className="border border-border bg-surface p-8 sm:p-10">
         <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">

@@ -2,6 +2,7 @@ import { BlogContent } from '@/components/BlogContent';
 import { JsonLd } from '@/components/JsonLd';
 import { absoluteUrl, author } from '@/content/site';
 import { getAllPosts } from '@/lib/posts';
+import { NewsletterSignup } from '@/components/NewsletterSignup';
 
 export const metadata = {
   title: 'Writing',
@@ -50,6 +51,8 @@ export default function Blog() {
       </div>
 
       <BlogContent posts={posts} />
+
+      <NewsletterSignup />
     </div>
   );
 }

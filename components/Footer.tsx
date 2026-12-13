@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { bookConsultUrl } from '@/content/links';
+import { bookConsultUrl, newsletterUrl } from '@/content/links';
 
 const socialLinks = [
   {
@@ -79,6 +79,14 @@ export function Footer() {
           <Link href="/about" className="font-mono transition-colors hover:text-link">
             About
           </Link>
+          <a
+            href={newsletterUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-mono transition-colors hover:text-link"
+          >
+            Newsletter
+          </a>
 
           <div className="flex items-center gap-4 border-l border-border pl-4">
             {socialLinks.map((link) => (
