@@ -66,6 +66,7 @@ export const metadata: Metadata = {
       },
     ],
   },
+  referrer: 'strict-origin-when-cross-origin',
   twitter: {
     card: 'summary_large_image',
     title: 'Muhammad Sohaib Roomi — Secure AI Operations Systems',
@@ -73,6 +74,21 @@ export const metadata: Metadata = {
     images: [absoluteUrl('/headshot.jpg')],
   },
 };
+
+// GitHub Pages cannot send custom response headers, so the policy is set by
+// meta tag. frame-ancestors is ignored in a meta CSP; that needs real headers.
+const contentSecurityPolicy = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline'",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data:",
+  "font-src 'self'",
+  "connect-src 'self'",
+  "object-src 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  'upgrade-insecure-requests',
+].join('; ');
 
 const personJsonLd = {
   '@context': 'https://schema.org',
@@ -141,6 +157,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <head>
+        <meta httpEquiv="Content-Security-Policy" content={contentSecurityPolicy} />
+      </head>
       <body
         className={`${inter.variable} ${jetbrains.variable} font-sans antialiased`}
       >
