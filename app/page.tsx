@@ -50,7 +50,7 @@ export default function Home() {
             >
               BrightCert
             </a>
-            . Based in Lahore, working remotely.
+            .
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
