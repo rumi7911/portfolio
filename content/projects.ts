@@ -33,7 +33,7 @@ export const projects: Project[] = [
     description:
       'AI-managed operations for service businesses. The platform focuses on automating scheduling, client follow-ups, reporting, and back-office workflows without adding headcount.',
     href: 'https://www.cognumi.co.uk/',
-    year: '2024–Present',
+    year: '2026–Present',
     role: 'Founder',
     outcome: 'AI operations platform for service teams',
     tags: ['AI', 'Operations', 'Founder', 'SaaS'],
