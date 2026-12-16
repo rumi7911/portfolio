@@ -59,7 +59,7 @@ export const projects: Project[] = [
     description:
       'Custom AI agents and workflow deployments for teams that need reliable automation across research, outreach, reporting, and internal operations.',
     href: 'https://agentalent.ai/builders/ce3b41ea-2b9f-40fc-aa57-36f6ebebc6a9',
-    year: '2024–Present',
+    year: '2026–Present',
     role: 'Builder',
     outcome: 'Client-facing agentic automation work',
     tags: ['Agentic AI', 'Automation', 'LLMs', 'Consulting'],
