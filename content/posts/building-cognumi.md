@@ -1,6 +1,6 @@
 ---
 title: Why I Started Cognumi
-date: '2025-06-15'
+date: '2026-06-15'
 excerpt: Most service businesses don't have an operations problem. They have a coordination problem that looks like an operations problem.
 tags: ['Startups', 'AI', 'Operations']
 ---
