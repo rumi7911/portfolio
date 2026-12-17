@@ -63,6 +63,7 @@ export const projects: Project[] = [
     role: 'Creator',
     outcome: 'Open source AI tool, tested on every change',
     tags: ['MCP', 'TypeScript', 'AI Tools', 'Cyber Essentials', 'Open Source'],
+    featured: true,
   },
   {
     title: 'agentalent.ai — Custom Agentic Workflows',
@@ -123,7 +124,6 @@ export const projects: Project[] = [
     role: 'Creator',
     outcome: 'Local-first Swift productivity app',
     tags: ['Swift', 'macOS', 'Native', 'Open Source'],
-    featured: true,
   },
   {
     title: 'Building Mobile Apps with Claude Code in 2026',
