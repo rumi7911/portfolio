@@ -55,6 +55,16 @@ export const projects: Project[] = [
     ],
   },
   {
+    title: 'Cyber Essentials MCP Server',
+    description:
+      'An open source MCP server that lets AI assistants quote the official UK Cyber Essentials rules word for word, with the section and page. In a 20-question test run twice, it took a smaller Claude model from 33 to 40 correct answers out of 40.',
+    href: 'https://github.com/rumi7911/cyber-essentials-mcp',
+    year: '2026',
+    role: 'Creator',
+    outcome: 'Open source AI tool, tested on every change',
+    tags: ['MCP', 'TypeScript', 'AI Tools', 'Cyber Essentials', 'Open Source'],
+  },
+  {
     title: 'agentalent.ai — Custom Agentic Workflows',
     description:
       'Custom AI agents and workflow deployments for teams that need reliable automation across research, outreach, reporting, and internal operations.',
